@@ -1,0 +1,19 @@
+[project]
+name = "finch-docs"
+version = "0.1.0"
+description = "Documentation for Finch — The Minimal Observability Infrastructure"
+readme = "README.md"
+authors = [
+    {name = "Tobias Schäfer", email = "beets-store@blackox.org"},
+]
+requires-python = ">=3.13"
+dependencies = [
+    "zensical==0.0.31",
+]
+
+[project.urls]
+Homepage = "https://github.com/tschaefer/finch-docs"
+
+[build-system]
+requires = ["pdm-backend"]
+build-backend = "pdm.backend"

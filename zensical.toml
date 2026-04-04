@@ -1,0 +1,80 @@
+[project]
+site_name = "The Minimal Observability Infrastructure"
+site_description = "Technical documentation for Finch: stack internals, deployment workflow, security model, CLI reference, and step-by-step tutorials."
+site_author = "Tobias Schäfer"
+copyright = "Copyright &copy; 2026 Tobias Schäfer"
+
+repo_name = "tschaefer/finch-docs"
+repo_url = "https://github.com/tschaefer/finch-docs"
+
+nav = [
+  {"Home" = "index.md"},
+  {"Stack" = [
+    {"Overview" = "stack/index.md"},
+    {"Services" = "stack/services.md"},
+    {"Architecture" = "stack/architecture.md"},
+  ]},
+  {"Deployment" = [
+    {"Workflow" = "deployment/workflow.md"},
+    {"TLS Options" = "deployment/tls-options.md"},
+  ]},
+  {"Finch Service" = [
+    {"Agent Management" = "finch/agent-management.md"},
+    {"Authentication" = "finch/authentication.md"},
+    {"Dashboard" = "finch/dashboard.md"},
+  ]},
+  {"Agent" = [
+    {"Collection Options" = "agent/options.md"},
+    {"Managing Agents" = "agent/manage.md"},
+    {"Token Renewal" = "agent/token-renewal.md"},
+    {"Windows" = "agent/windows.md"},
+  ]},
+  {"Security" = "security.md"},
+  {"CLI Reference" = "reference/cli.md"},
+  {"Tutorials" = [
+    {"Overview" = "tutorials/index.md"},
+    {"Recover an Agent Breach" = "tutorials/recover-agent-breach.md"},
+    {"Rotate mTLS Certificates" = "tutorials/rotate-certificates.md"},
+    {"Rotate the Signing Secret" = "tutorials/rotate-secret.md"},
+    {"Re-enroll an Agent" = "tutorials/re-enroll-agent.md"},
+  ]},
+  {"Glossary" = "glossary.md"},
+]
+
+[project.theme]
+features = [
+  "content.action.edit",
+  "content.action.view",
+  "content.code.copy",
+  "content.code.annotate",
+  "content.tabs.link",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.instant.prefetch",
+  "navigation.path",
+  "navigation.sections",
+  "navigation.tabs",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+]
+logo = "https://raw.githubusercontent.com/tschaefer/finch/main/.brand/finch-logo-horizontal-dark.svg"
+
+[project.theme.font]
+text = "Ubuntu"
+code = "Roboto Mono"
+
+[[project.theme.palette]]
+scheme = "default"
+primary = "purple"
+accent = "deep purple"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+scheme = "slate"
+primary = "amber"
+accent = "orange"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"

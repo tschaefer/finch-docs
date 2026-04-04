@@ -1,0 +1,6 @@
+.copilot-venv/
+site/
+__pycache__/
+*.pyc
+finch-docs.egg-info/
+finch_docs.egg-info/
