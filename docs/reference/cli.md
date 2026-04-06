@@ -419,6 +419,7 @@ finchctl agent describe service-name [flags]
 |------|---------|-------------|
 | `--agent.rid` | | Resource identifier of the agent |
 | `--output.json` | `false` | Output in JSON format |
+| `--output.yaml` | `false` | Output in YAML format |
 
 **Example**
 
