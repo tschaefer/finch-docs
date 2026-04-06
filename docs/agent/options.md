@@ -162,9 +162,8 @@ generated on registration. This makes YAML files safe to reuse.
 ```
 finchctl agent describe \
   --agent.rid rid:finch:8d134b24c2541730:agent:59ddbb5d-73b2-45bf-95d3-5520dcf37618 \
-  --output.json \
-  finch.example.com | \
-  yq --input-format json --outformat yaml > agent.yaml
+  --output.yaml \
+  finch.example.com > agent.yaml
 ```
 
 `agent edit` also accepts `--agent.file`, but the `hostname` and `node` fields

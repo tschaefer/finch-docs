@@ -50,9 +50,8 @@ Alternatively, export the old configuration to a YAML file and pass it directly:
 ```
 finchctl agent describe \
   --agent.rid rid:finch:8d134b24c2541730:agent:59ddbb5d-73b2-45bf-95d3-5520dcf37618 \
-  --output.json \
-  finch.example.com \
-  | yq --input-format json --output-format yaml > agent.yaml
+  --output.yaml \
+  finch.example.com > agent.yaml
 
 finchctl agent register \
   --agent.file agent.yaml \
