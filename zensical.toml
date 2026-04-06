@@ -6,6 +6,8 @@ copyright = "Copyright &copy; 2026 Tobias Schäfer"
 
 repo_name = "tschaefer/finch-docs"
 repo_url = "https://github.com/tschaefer/finch-docs"
+view_uri = "main/docs/"
+edit_uri = "edit/main/docs/"
 
 nav = [
   {"Home" = "index.md"},
