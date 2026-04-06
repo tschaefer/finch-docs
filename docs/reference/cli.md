@@ -371,6 +371,7 @@ finchctl agent edit service-name [flags]
 | `--agent.logs.journal` | `false` | Collect systemd journal logs |
 | `--agent.logs.docker` | `false` | Collect Docker container logs |
 | `--agent.logs.files` | | File paths to collect logs from |
+| `--agent.logs.events` | | Windows event log channels *(Windows agents only)* |
 | `--agent.metrics` | `false` | Collect node metrics |
 | `--agent.metrics.targets` | | Scrape targets for metrics |
 | `--agent.profiles` | `false` | Enable continuous profiling |
