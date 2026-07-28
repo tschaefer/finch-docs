@@ -530,8 +530,8 @@ finchctl agent doctor [user@]host[:port] [flags]
 | Flag | Default | Description |
 |------|---------|-------------|
 | `--output.json` | `false` | Output in JSON format |
-| `--check.optionals` | `false` | Check for optional requirements for remote only deployment` |
-| `--check.ports` | `false` | Check for Alloy listen ports` |
+| `--check.optionals` | `false` | Check for optional requirements for remote only deployment |
+| `--check.ports` | `false` | Check for Alloy listen ports |
 
 **Example**
 
