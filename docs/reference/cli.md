@@ -261,6 +261,26 @@ finchctl service dashboard finch.example.com \
 
 ---
 
+### `service doctor`
+
+Verify a remote system has all requirements to deploy the Finch service.
+
+```
+finchctl service doctor [user@]host[:port] [flags]
+```
+
+| Flag | Default | Description |
+|------|---------|-------------|
+| `--output.json` | `false` | Output in JSON format |
+
+**Example**
+
+```
+finchctl service doctor root@10.19.80.100
+```
+
+---
+
 ## `agent` - Manage Finch agents
 
 ```
@@ -495,6 +515,30 @@ finchctl agent teardown [user@]host[:port] [flags]
 
 ```
 finchctl agent teardown root@172.17.0.4
+```
+
+---
+
+### `agent doctor`
+
+Verify a remote system has all requirements to deploy Alloy.
+
+```
+finchctl agent doctor [user@]host[:port] [flags]
+```
+
+| Flag | Default | Description |
+|------|---------|-------------|
+| `--output.json` | `false` | Output in JSON format |
+| `--check.optionals` | `false` | Check for optional requirements for remote only deployment` |
+| `--check.ports` | `false` | Check for Alloy listen ports` |
+
+**Example**
+
+```
+finchctl agent doctor root@172.17.0.4 \
+  --check.optionals \
+  --check.ports
 ```
 
 ---
