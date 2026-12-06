@@ -60,7 +60,7 @@ client certificate. The full flow:
 
 ### Certificate architecture
 
-All mTLS assets are generated **client-side** by `finchctl` using ECDSA P-256:
+All mTLS assets are generated **client-side** by `finchctl` using ML-DSA-44:
 
 - A CA certificate and key are generated locally. The CA key is discarded
   immediately after signing; it is never stored.
